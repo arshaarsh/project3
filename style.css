@@ -1,0 +1,386 @@
+.sec0{
+    background-color: rgba(0, 0, 0, 0.563);
+
+}
+.nav-link1{
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 15px;
+}
+.nav-link2{
+    color: white;
+    text-decoration: none;
+    padding: 10px;
+    font-size:  13px;
+    font-weight: bold;
+}
+.navbar-brand1{
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: bold;
+    /* margin-left: 40px; */
+}
+.imge{
+    margin-left: 30px;
+}
+
+
+.sec{
+    background-image: url(icons.jpg);
+    background-size: cover;
+}
+.frame{
+    color: white;
+    text-align: center;
+    font-size: 62px;
+    font-family:'Lucida Calligraphy';
+    font-weight: bold;
+}
+.frame1{
+    color: white;
+    text-align: center;
+    font-size: 30px;
+}
+.inbox{
+    padding: 10%;
+}
+.bi1{
+    color: rgb(255, 255, 255);
+    font-size: 35px;
+    text-align: center;
+    padding-bottom: 40px;
+}
+.sec1{
+    margin-top: 40px;
+}
+.inbox1{
+    border: 1px solid gray;
+    padding: 42px;
+    text-align: center;
+    border-radius: 4px;
+    margin-top: 60px;
+
+}
+.dev{
+    font-size: 35px;
+    font-weight: bold;
+
+}
+.dev1{
+    color: rgb(100, 94, 94);
+    font-weight: bold;
+}
+.tele{
+    font-size: 35px;
+    font-weight: bold;
+}
+.inbox2{
+    border: 1px solid gray;
+    text-align: center;
+    padding: 42px;
+    border-radius: 4px;
+    margin-top: 60px;
+}
+.inbox3{
+    border: 1px solid gray;
+    text-align: center;
+    padding: 30px;
+    border-radius: 4px;
+    margin-top: 60px;
+}
+.inbox4{
+    border: 1px solid gray;
+    text-align: center;
+    padding: 30px;
+    border-radius: 4px;
+    margin-top: 30px;
+}
+.inbox5{
+    border: 1px solid gray;
+    text-align: center;
+    padding: 42px;
+    border-radius: 4px;
+    margin-top: 30px;
+}
+.inbox6{
+    border: 1px solid gray;
+    text-align: center;
+    padding: 42px;
+    border-radius: 4px;
+    margin-top: 30px;
+}
+.site{
+    font-size: 35px;
+    font-weight: bold;
+}
+.one{
+    color: hsl(139.86deg 65.61% 43.33%);
+    font-family:'Courier';
+    font-weight: bold;
+}
+.two{
+    color: hsl(197.79deg 99% 39.41%);
+    font-family:'Courier';
+    font-weight: bold;
+}
+.three{
+    color: hsl(5.26deg 78.08% 57.06%);
+    font-family:'Courier';
+    font-weight: bold;
+}
+.four{
+    color:  hsla(210, 84%, 27%, 0.881);
+    font-family:'Courier';
+    font-weight: bold;
+}
+.learn{
+        background-color: hsl(139.86deg 65.61% 43.33%);
+        color: white;
+        padding: 5px 25px;
+        text-decoration: none;
+        font-size: 17px;
+        padding: 7px 30px;
+        border-radius: 2px;
+        font-weight: bold;
+}
+.learn2{
+    background-color: hsl(197.79deg 99% 39.41%);
+    color: white;
+    padding: 5px 25px;
+    text-decoration: none;
+    font-size: 17px;
+    padding: 7px 30px;
+    border-radius: 2px;
+    font-weight: bold;
+}
+.learn3{
+    background-color: hsl(5.26deg 78.08% 57.06%);
+    color: white;
+    padding: 5px 25px;
+    text-decoration: none;
+    font-size: 17px;
+    padding: 7px 30px;
+    border-radius: 2px;
+    font-weight: bold;
+}
+.learn4{
+    background-color: hsla(210, 84%, 27%, 0.881);
+    color: white;
+    padding: 5px 25px;
+    text-decoration: none;
+    font-size: 17px;
+    padding: 7px 30px;
+    border-radius: 2px;
+    font-weight: bold;
+}
+.tm{
+    font-size: 13px;
+}
+
+.sec2{
+    background-color: hsla(208, 60%, 18%, 0.912);
+    margin-top: 50px;
+    padding: 30px;
+}
+.inbox7{
+   text-align: center;
+}
+.bi2{
+    color: rgba(255, 255, 255, 0.826);
+    font-size:48px ;
+}
+.m{
+    color: white;
+    font-size: 80PX;
+    font-weight: lighter;
+    font-family:  'Courier';
+}
+.n{
+    color: rgb(255, 255, 255);
+    /* font-size: 33px; */
+}
+.sec3{
+    background-image: url(photo2.avif);
+    background-size: cover;
+    /* padding-top: 50px; */
+}
+.our{
+    color: black;
+    font-family:'Lucida Calligraphy';
+    text-align: center;
+    font-size: 55px;
+    font-weight: bold;
+}
+.our1{
+    color: rgb(70, 59, 59);
+    font-style: bold;
+    text-align: center;
+    font-size: 23px;
+    margin-bottom: 5%;
+}
+.inbox8{
+    margin-top:6% ;
+}
+.loader{
+    border: 16px solid #f3f3f3;
+    border-radius: 50%;
+    border-top: 16px solid hsl(130.67deg 54.22% 48.82%);
+    width: 170px;
+    height: 170px;
+    transform:rotate(45deg);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    margin: auto;
+}
+.loader p{
+  transform:rotate(-45deg);
+  font-size:50px;
+  color: white;
+}
+.loader1{
+    border: 16px solid #f3f3f3;
+    border-radius: 50%;
+    border-top: 16px solid hsl(130.67deg 54.22% 48.82%);
+    border-right: 16px solid hsl(130.67deg 54.22% 48.82%);
+    border-bottom: 16px solid hsl(130.67deg 54.22% 48.82%);
+    width: 170px;
+    height: 170px;
+    transform:rotate(45deg);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    margin: auto;
+}
+.loader1 p{
+  transform:rotate(-45deg);
+  font-size:50px;
+  color: white;
+}
+.loader2{
+    border: 16px solid #f3f3f3;
+    border-radius: 50%;
+    border-top: 16px solid hsl(130.67deg 54.22% 48.82%);
+    border-right: 16px solid hsl(130.67deg 54.22% 48.82%);
+    border-bottom: 16px solid hsl(130.67deg 54.22% 48.82%);
+    border-left: 16px solid hsl(130.67deg 54.22% 48.82%);
+    width: 170px;
+    height: 170px;
+    transform:rotate(45deg);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    margin: auto;
+}
+.loader2 p{
+  transform:rotate(-45deg);
+  font-size:50px;
+  color: white;
+}
+.time{
+    text-align: center;
+    font-weight: bold;
+    margin-bottom:25%;
+}
+.sec4{
+    background-color: hsl(48.44deg 100% 62.35%);
+    padding-bottom: 8%;
+}
+.awa{
+    text-align: center;
+    padding: 65px;
+    font-size: 50px;
+    font-weight: bold;
+    font-family:'Lucida Calligraphy';
+}
+.gar{
+    font-weight: bold;
+    font-size: 50px;
+}
+.teler{
+    font-size: 23px;
+    margin-left: 30px;
+}
+.mob{
+    margin-left: 30px;
+    color:hsl(0deg 0% 33.33%);
+}
+.inbox11{
+    text-align: center;
+    margin-top: 7%;
+}
+.test{
+    font-size: 55px;
+    font-weight: bold;
+    font-family:'Lucida Calligraphy';
+}
+.inbox12{
+    background-color: hsl(213.33deg 17.65% 90%);
+    text-align: center;
+    padding: 7%;
+    margin-top: 10%;
+}
+.inbox13{
+    margin-top: 6%;
+    padding-left: 8%;
+}
+.dan{
+    font-weight: bold;
+}
+.prin{
+    color: rgb(125, 124, 124);
+}
+.sec6{
+    text-align: center;
+}
+.red{
+    margin:10px ;
+}
+.sec7{
+    background-color: hsl(220deg 9.68% 18.24%);
+}
+.inbox14{
+    padding-top: 7%;
+}
+.net{
+    color: rgb(125, 124, 124);
+    font-size: 20px;
+    padding-top: 5%;
+}
+.net1{
+    color: white;
+    font-size: 20px;
+}
+.get{
+    color: rgb(125, 124, 124);
+    font-size: 20px;
+    padding-top: 20%;
+}
+.get1{
+    color: rgb(125, 124, 124);
+    font-size: 20px;
+    padding-top: 10px;
+}
+.fr{
+    color: white;
+    font-size: 13px;
+    /* padding-right: 28%; */
+}
+.use{
+    color: white;
+    padding-top: 50px;
+}
+.inbox17{
+    color:rgb(125, 124, 124) ;
+}
+.fr1{
+    font-size: 13px;
+}
+.bi3{
+    color: white;
+}
+.copy{
+    color: white;
+}
